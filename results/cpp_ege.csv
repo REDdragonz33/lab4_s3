@@ -1,0 +1,5 @@
+students,workers,repeats,sequential_median_ms,parallel_median_ms
+10000,4,9,0.091,0.552
+100000,4,9,1.414,1.547
+500000,4,9,8.259,5.151
+1000000,4,9,16.029,11.154

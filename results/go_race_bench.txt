@@ -1,0 +1,12 @@
+goos: linux
+goarch: amd64
+pkg: lab4_go/lab4_tasks
+cpu: AMD EPYC 9V74 80-Core Processor                
+BenchmarkRace/Mutex-9         	    2730	     65295 ns/op
+BenchmarkRace/Semaphore-9     	     388	    488243 ns/op
+BenchmarkRace/Barrier-9       	     158	   1097968 ns/op
+BenchmarkRace/SpinLock-9      	     948	    182864 ns/op
+BenchmarkRace/SpinWait-9      	    2154	     93430 ns/op
+BenchmarkRace/Monitor-9       	    1561	    122230 ns/op
+PASS
+ok  	lab4_go/lab4_tasks	1.486s
